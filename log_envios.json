@@ -1782,5 +1782,13 @@
     "titulo": "[Recomendado] Patch Zero",
     "enlace": "https://store.steampowered.com/app/2444400/Patch_Zero/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-2444400-Patch_Zero--c4ecc606cb"
+  },
+  {
+    "fecha_envio_utc": "2026-11-30T19:30:24.437856+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Dawn of War IV: la batalla comienza ahora",
+    "enlace": "https://juegohispano.com/mensaje/dawn-of-war-iv-early-access",
+    "uid": "https://juegohispano.com/mensaje/dawn-of-war-iv-early-access"
   }
 ]
