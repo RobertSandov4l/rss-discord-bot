@@ -2118,5 +2118,13 @@
     "titulo": "[Recomendado] Title II",
     "enlace": "https://store.steampowered.com/app/5328940/Title_II/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-5328940-Title_II--a2abc161fc"
+  },
+  {
+    "fecha_envio_utc": "2026-12-01T09:00:31.156537+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Hela: of Mice & Magic | Pequeños héroes, grandes aventuras",
+    "enlace": "https://juegohispano.com/mensaje/resena-hela-of-mice-and-magic",
+    "uid": "https://juegohispano.com/mensaje/resena-hela-of-mice-and-magic"
   }
 ]
