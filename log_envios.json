@@ -2246,5 +2246,29 @@
     "titulo": "Reseña Liminoid | Perdido en lugares donde nadie debería estar",
     "enlace": "https://juegohispano.com/mensaje/resena-liminoid",
     "uid": "https://juegohispano.com/mensaje/resena-liminoid"
+  },
+  {
+    "fecha_envio_utc": "2026-12-03T17:00:28.046068+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña La Muraille 1806 | La horda no nos dará descanso",
+    "enlace": "https://juegohispano.com/mensaje/resena-la-muraille-1806",
+    "uid": "https://juegohispano.com/mensaje/resena-la-muraille-1806"
+  },
+  {
+    "fecha_envio_utc": "2026-12-03T17:00:31.639492+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Inscripciones para el evento de Steam \"Festival Indie Hispano\"",
+    "enlace": "https://steamcommunity.com/groups/comuespanol/announcements/detail/686398238927880907",
+    "uid": "https://steamcommunity.com/groups/comuespanol/announcements/detail/686398238927880907"
+  },
+  {
+    "fecha_envio_utc": "2026-12-03T17:00:34.225586+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Inscripciones para el evento de Steam &quot;Festival Indie Hispano&quot;",
+    "enlace": "https://steamcommunity.com/groups/comuespanol/events//686398238927880906",
+    "uid": "https://steamcommunity.com/groups/comuespanol/events//686398238927880906"
   }
 ]
