@@ -2326,5 +2326,13 @@
     "titulo": "Reseña Appulse | De los recreativos a la galaxia",
     "enlace": "https://juegohispano.com/mensaje/resena-appulse",
     "uid": "https://juegohispano.com/mensaje/resena-appulse"
+  },
+  {
+    "fecha_envio_utc": "2026-12-04T02:50:30.811768+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Appulse",
+    "enlace": "https://store.steampowered.com/app/3498700/Appulse/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3498700-Appulse--6bee80ee15"
   }
 ]
