@@ -2286,5 +2286,21 @@
     "titulo": "Reseña Origament: A Paper Adventure | Encuentra el camino",
     "enlace": "https://juegohispano.com/mensaje/resena-origament-a-paper-adventure",
     "uid": "https://juegohispano.com/mensaje/resena-origament-a-paper-adventure"
+  },
+  {
+    "fecha_envio_utc": "2026-12-04T01:40:20.971236+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Origament A Paper Adventure",
+    "enlace": "https://store.steampowered.com/app/3448430/Origament_A_Paper_Adventure/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3448430-Origament_A_Paper_Adventure--3d3c8280ef"
+  },
+  {
+    "fecha_envio_utc": "2026-12-04T01:40:24.400604+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Coffee Talk: Episode 2 Hibiscus & Butterfly | Historias que se comparten con una taza de café",
+    "enlace": "https://juegohispano.com/mensaje/resena-coffee-talk-episode-2-hibiscus-butterfly",
+    "uid": "https://juegohispano.com/mensaje/resena-coffee-talk-episode-2-hibiscus-butterfly"
   }
 ]
