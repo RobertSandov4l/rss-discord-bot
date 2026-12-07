@@ -2422,5 +2422,21 @@
     "titulo": "Zero Point, el juego de supervivencia y ciencia ficción de Bloomery, estrena tráiler",
     "enlace": "https://juegohispano.com/mensaje/zero-point-estrena-trailer",
     "uid": "https://juegohispano.com/mensaje/zero-point-estrena-trailer"
+  },
+  {
+    "fecha_envio_utc": "2026-12-07T19:10:20.146614+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Company of Heroes 3",
+    "enlace": "https://store.steampowered.com/app/1677280/Company_of_Heroes_3/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-1677280-Company_of_Heroes_3--774d3e407e"
+  },
+  {
+    "fecha_envio_utc": "2026-12-07T19:10:23.569134+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Company of Heroes 3 | De vuelta a la gloria",
+    "enlace": "https://juegohispano.com/mensaje/resena-company-of-heroes-3",
+    "uid": "https://juegohispano.com/mensaje/resena-company-of-heroes-3"
   }
 ]
