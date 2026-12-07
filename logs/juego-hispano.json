@@ -462,5 +462,21 @@
     "titulo": "Reseña Theocracy | El Imperio mexica desde otra perspectiva",
     "enlace": "https://juegohispano.com/mensaje/resena-theocracy",
     "uid": "https://juegohispano.com/mensaje/resena-theocracy"
+  },
+  {
+    "fecha_envio_utc": "2026-12-07T23:00:28.382363+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Soldiers at War | La moda de la guerra",
+    "enlace": "https://juegohispano.com/mensaje/resena-soldiers-at-war",
+    "uid": "https://juegohispano.com/mensaje/resena-soldiers-at-war"
+  },
+  {
+    "fecha_envio_utc": "2026-12-07T23:00:31.006348+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Quadrillion Carrots | De arrancar zanahorias a automatizar una granja",
+    "enlace": "https://juegohispano.com/mensaje/resena-quadrillion-carrots",
+    "uid": "https://juegohispano.com/mensaje/resena-quadrillion-carrots"
   }
 ]
