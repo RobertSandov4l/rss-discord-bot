@@ -2526,5 +2526,21 @@
     "titulo": "Preview Football Inc | Metegol casual en miniatura",
     "enlace": "https://juegohispano.com/mensaje/preview-football-inc",
     "uid": "https://juegohispano.com/mensaje/preview-football-inc"
+  },
+  {
+    "fecha_envio_utc": "2026-12-07T23:50:25.135327+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Informativo] FootBall Inc",
+    "enlace": "https://store.steampowered.com/app/5563500/FootBall_Inc/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-5563500-FootBall_Inc--4690e39163"
+  },
+  {
+    "fecha_envio_utc": "2026-12-07T23:50:28.423437+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Preview Hack Fate | Dos mundos, un misterio",
+    "enlace": "https://juegohispano.com/mensaje/preview-hack-fate",
+    "uid": "https://juegohispano.com/mensaje/preview-hack-fate"
   }
 ]
