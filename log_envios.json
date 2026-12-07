@@ -2446,5 +2446,13 @@
     "titulo": "Reseña Apple Crumble | Un postre que dice mucho",
     "enlace": "https://juegohispano.com/mensaje/resena-apple-crumble",
     "uid": "https://juegohispano.com/mensaje/resena-apple-crumble"
+  },
+  {
+    "fecha_envio_utc": "2026-12-07T19:50:20.989450+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Apple Crumble",
+    "enlace": "https://store.steampowered.com/app/4110770/Apple_Crumble/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-4110770-Apple_Crumble--3b4289d77c"
   }
 ]
