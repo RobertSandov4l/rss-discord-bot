@@ -2582,5 +2582,21 @@
     "titulo": "Reseña Quiet Bloom | De un desierto olvidado a un oasis lleno de vida",
     "enlace": "https://juegohispano.com/mensaje/resena-quiet-bloom",
     "uid": "https://juegohispano.com/mensaje/resena-quiet-bloom"
+  },
+  {
+    "fecha_envio_utc": "2026-12-08T01:20:25.639865+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Quiet Bloom",
+    "enlace": "https://store.steampowered.com/app/5282710/Quiet_Bloom/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-5282710-Quiet_Bloom--d7f2bc4598"
+  },
+  {
+    "fecha_envio_utc": "2026-12-08T01:20:30.062655+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Night of the Living Toys | Ordena tu colección encantada",
+    "enlace": "https://juegohispano.com/mensaje/resena-night-of-the-living-toys",
+    "uid": "https://juegohispano.com/mensaje/resena-night-of-the-living-toys"
   }
 ]
