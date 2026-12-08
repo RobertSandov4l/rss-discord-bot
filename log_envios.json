@@ -2542,5 +2542,13 @@
     "titulo": "Preview Hack Fate | Dos mundos, un misterio",
     "enlace": "https://juegohispano.com/mensaje/preview-hack-fate",
     "uid": "https://juegohispano.com/mensaje/preview-hack-fate"
+  },
+  {
+    "fecha_envio_utc": "2026-12-08T00:00:27.709284+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña SAGWI | Una aventura entre hordas y leyendas",
+    "enlace": "https://juegohispano.com/mensaje/resena-sagwi",
+    "uid": "https://juegohispano.com/mensaje/resena-sagwi"
   }
 ]
