@@ -2566,5 +2566,21 @@
     "titulo": "Reseña SHOCK | Las cicatrices de una guerra que nunca terminó",
     "enlace": "https://juegohispano.com/mensaje/resena-shock",
     "uid": "https://juegohispano.com/mensaje/resena-shock"
+  },
+  {
+    "fecha_envio_utc": "2026-12-08T01:10:20.604635+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] SHOCK",
+    "enlace": "https://store.steampowered.com/app/3391130/SHOCK/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3391130-SHOCK--dead368124"
+  },
+  {
+    "fecha_envio_utc": "2026-12-08T01:10:24.262705+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Quiet Bloom | De un desierto olvidado a un oasis lleno de vida",
+    "enlace": "https://juegohispano.com/mensaje/resena-quiet-bloom",
+    "uid": "https://juegohispano.com/mensaje/resena-quiet-bloom"
   }
 ]
