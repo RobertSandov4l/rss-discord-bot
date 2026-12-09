@@ -174,5 +174,21 @@
     "titulo": "Inscripciones para el evento de Steam &quot;Festival Indie Hispano&quot;",
     "enlace": "https://steamcommunity.com/groups/comuespanol/events//686398238927880906",
     "uid": "https://steamcommunity.com/groups/comuespanol/events//686398238927880906"
+  },
+  {
+    "fecha_envio_utc": "2026-12-09T19:30:28.682558+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Call of Juarez: Gunslinger Gratis en Steam",
+    "enlace": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger?curator_clanid=9753302",
+    "uid": "https://steamcommunity.com/groups/comuespanol/announcements/detail/702161471183782010"
+  },
+  {
+    "fecha_envio_utc": "2026-12-09T19:30:31.974136+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Call of Juarez: Gunslinger Gratis en Steam",
+    "enlace": "https://steamcommunity.com/groups/comuespanol/events//702161471183782009",
+    "uid": "https://steamcommunity.com/groups/comuespanol/events//702161471183782009"
   }
 ]
