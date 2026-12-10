@@ -2702,5 +2702,21 @@
     "titulo": "Reseña Bellwright | Tu ejército, tus normas, una aventura épica",
     "enlace": "https://juegohispano.com/mensaje/resena-bellwright",
     "uid": "https://juegohispano.com/mensaje/resena-bellwright"
+  },
+  {
+    "fecha_envio_utc": "2026-12-10T03:00:37.796166+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Bellwright",
+    "enlace": "https://store.steampowered.com/app/1812450/Bellwright/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-1812450-Bellwright--836b43ba7e"
+  },
+  {
+    "fecha_envio_utc": "2026-12-10T03:00:41.501506+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña de Barnburners: Hockey Old School",
+    "enlace": "https://juegohispano.com/mensaje/resena-barnburners",
+    "uid": "https://juegohispano.com/mensaje/resena-barnburners"
   }
 ]
