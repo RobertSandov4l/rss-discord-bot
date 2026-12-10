@@ -2718,5 +2718,21 @@
     "titulo": "Reseña de Barnburners: Hockey Old School",
     "enlace": "https://juegohispano.com/mensaje/resena-barnburners",
     "uid": "https://juegohispano.com/mensaje/resena-barnburners"
+  },
+  {
+    "fecha_envio_utc": "2026-12-10T03:10:26.051757+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Barnburners",
+    "enlace": "https://store.steampowered.com/app/4842990/Barnburners/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-4842990-Barnburners--d04741f86e"
+  },
+  {
+    "fecha_envio_utc": "2026-12-10T03:10:29.527157+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Spaceborn Awakening | Despertar entre las estrellas",
+    "enlace": "https://juegohispano.com/mensaje/resena-spaceborn-awakening",
+    "uid": "https://juegohispano.com/mensaje/resena-spaceborn-awakening"
   }
 ]
