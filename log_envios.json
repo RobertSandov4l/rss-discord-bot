@@ -3070,5 +3070,21 @@
     "titulo": "[Recomendado] Token Defenders",
     "enlace": "https://store.steampowered.com/app/5630540/Token_Defenders/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-5630540-Token_Defenders--b99f0d461c"
+  },
+  {
+    "fecha_envio_utc": "2026-12-15T22:20:24.368069+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Consigue la insignia de tu resumen de 2026 en Steam y 50 de XP en la plataforma.",
+    "enlace": "https://steamcommunity.com/groups/comuespanol/announcements/detail/649244263790413910",
+    "uid": "https://steamcommunity.com/groups/comuespanol/announcements/detail/649244263790413910"
+  },
+  {
+    "fecha_envio_utc": "2026-12-15T22:20:27.041808+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Consigue la insignia de tu resumen de 2026 en Steam y 50 de XP en la plataforma.",
+    "enlace": "https://steamcommunity.com/groups/comuespanol/events//649244263790413909",
+    "uid": "https://steamcommunity.com/groups/comuespanol/events//649244263790413909"
   }
 ]
