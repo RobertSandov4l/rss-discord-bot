@@ -2998,5 +2998,13 @@
     "titulo": "Reseña CloverPit | La suerte tiene un precio",
     "enlace": "https://juegohispano.com/mensaje/resena-clover-pit",
     "uid": "https://juegohispano.com/mensaje/resena-clover-pit"
+  },
+  {
+    "fecha_envio_utc": "2026-12-15T17:20:24.663872+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Touhou Alkkagi",
+    "enlace": "https://store.steampowered.com/app/5607220/Touhou_Alkkagi/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-5607220-Touhou_Alkkagi--40e6d187d3"
   }
 ]
