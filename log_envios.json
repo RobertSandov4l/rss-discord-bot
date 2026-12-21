@@ -3374,5 +3374,21 @@
     "titulo": "[Informativo] Champion Tennis",
     "enlace": "https://store.steampowered.com/app/5335630/Champion_Tennis/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-5335630-Champion_Tennis--c8f4141ecd"
+  },
+  {
+    "fecha_envio_utc": "2026-12-21T01:30:44.569718+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Arcana",
+    "enlace": "https://store.steampowered.com/app/5367960/Arcana/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-5367960-Arcana--e80fecae11"
+  },
+  {
+    "fecha_envio_utc": "2026-12-21T01:30:47.867043+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Defender of Darkness | La oscuridad también se organiza",
+    "enlace": "https://juegohispano.com/mensaje/resena-defender-of-darkness",
+    "uid": "https://juegohispano.com/mensaje/resena-defender-of-darkness"
   }
 ]
