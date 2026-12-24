@@ -838,5 +838,21 @@
     "titulo": "Reseña HavenCraft | Sobreviviendo al tedio de hacer lo mismo todo el rato",
     "enlace": "https://juegohispano.com/mensaje/resena-havencraft",
     "uid": "https://juegohispano.com/mensaje/resena-havencraft"
+  },
+  {
+    "fecha_envio_utc": "2026-12-24T16:40:25.327427+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña John Carpenter's Toxic Commando | Zombis, ametralladoras, ¡acción!",
+    "enlace": "https://juegohispano.com/mensaje/resena-john-carpenters-toxic-commando",
+    "uid": "https://juegohispano.com/mensaje/resena-john-carpenters-toxic-commando"
+  },
+  {
+    "fecha_envio_utc": "2026-12-24T16:40:28.052458+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña theHunter: Call of the Wild - Texas Hunting Reserve | En el sur salvaje",
+    "enlace": "https://juegohispano.com/mensaje/resena-thehunter-call-of-the-wild-texas-hunting-reserve",
+    "uid": "https://juegohispano.com/mensaje/resena-thehunter-call-of-the-wild-texas-hunting-reserve"
   }
 ]
