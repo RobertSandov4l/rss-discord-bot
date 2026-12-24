@@ -878,5 +878,13 @@
     "titulo": "Reseña One more plate | Un caos con los monstruos",
     "enlace": "https://juegohispano.com/mensaje/resena-one-more-plate",
     "uid": "https://juegohispano.com/mensaje/resena-one-more-plate"
+  },
+  {
+    "fecha_envio_utc": "2026-12-24T19:00:36.039212+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña Ships At Sea | Navega, pesca y gestiona tu flota en Noruega",
+    "enlace": "https://juegohispano.com/mensaje/resena-ships-at-sea",
+    "uid": "https://juegohispano.com/mensaje/resena-ships-at-sea"
   }
 ]
