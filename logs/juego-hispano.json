@@ -830,5 +830,13 @@
     "titulo": "Reseña Revenge of the Mage | Entre la vida y la muerte",
     "enlace": "https://juegohispano.com/mensaje/resena-revenge-of-the-mage",
     "uid": "https://juegohispano.com/mensaje/resena-revenge-of-the-mage"
+  },
+  {
+    "fecha_envio_utc": "2026-12-24T16:30:39.174797+00:00",
+    "feed": "Juego Hispano",
+    "channel_id": "1512911543946186874",
+    "titulo": "Reseña HavenCraft | Sobreviviendo al tedio de hacer lo mismo todo el rato",
+    "enlace": "https://juegohispano.com/mensaje/resena-havencraft",
+    "uid": "https://juegohispano.com/mensaje/resena-havencraft"
   }
 ]
