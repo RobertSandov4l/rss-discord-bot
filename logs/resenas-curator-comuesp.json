@@ -2206,5 +2206,21 @@
     "titulo": "[Informativo] HavenCraft",
     "enlace": "https://store.steampowered.com/app/2481240/HavenCraft/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-2481240-HavenCraft--36ef0a20e9"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T03:20:29.626460+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Melvor Idle 2 A RuneScape Adventure",
+    "enlace": "https://store.steampowered.com/app/3218350/Melvor_Idle_2_A_RuneScape_Adventure/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3218350-Melvor_Idle_2_A_RuneScape_Adventure--5293d1dd53"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T03:20:32.676669+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Informativo] Factomancer",
+    "enlace": "https://store.steampowered.com/app/3979570/Factomancer/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3979570-Factomancer--6d6bb8f46d"
   }
 ]
