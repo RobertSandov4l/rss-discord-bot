@@ -2222,5 +2222,37 @@
     "titulo": "[Informativo] Factomancer",
     "enlace": "https://store.steampowered.com/app/3979570/Factomancer/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-3979570-Factomancer--6d6bb8f46d"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T03:30:38.147299+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] FACEMINER",
+    "enlace": "https://store.steampowered.com/app/2276980/FACEMINER/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-2276980-FACEMINER--2ee4c32faa"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T03:30:41.126394+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] TerraTech Legion",
+    "enlace": "https://store.steampowered.com/app/3596700/TerraTech_Legion/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3596700-TerraTech_Legion--88fe0edf36"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T03:30:43.582289+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] CloverPit",
+    "enlace": "https://store.steampowered.com/app/3314790/CloverPit/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3314790-CloverPit--cedae092b0"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T03:30:45.963429+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Edenfall Legacy of the First Wardens",
+    "enlace": "https://store.steampowered.com/app/2249060/Edenfall_Legacy_of_the_First_Wardens/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-2249060-Edenfall_Legacy_of_the_First_Wardens--fcef9552bb"
   }
 ]
