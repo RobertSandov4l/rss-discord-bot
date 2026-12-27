@@ -4262,5 +4262,45 @@
     "titulo": "Reseña Leviathan: Rhino | La calma antes del final",
     "enlace": "https://juegohispano.com/mensaje/resena-leviathan-rhino",
     "uid": "https://juegohispano.com/mensaje/resena-leviathan-rhino"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T22:30:29.266274+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Ace of Jianghu",
+    "enlace": "https://store.steampowered.com/app/5308960/Ace_of_Jianghu/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-5308960-Ace_of_Jianghu--33c802dbaa"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T22:30:32.170347+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Informativo] Barbie Rewind",
+    "enlace": "https://store.steampowered.com/app/4082030/Barbie_Rewind/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-4082030-Barbie_Rewind--3767876025"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T22:30:35.105491+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Blood Canvas Bareknuckle Boxing",
+    "enlace": "https://store.steampowered.com/app/4982860/Blood_Canvas_Bareknuckle_Boxing/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-4982860-Blood_Canvas_Bareknuckle_Boxing--d23b7efc3c"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T22:30:37.458716+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Informativo] Bolt of Whalington",
+    "enlace": "https://store.steampowered.com/app/3535270/Bolt_of_Whalington/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3535270-Bolt_of_Whalington--6ab351b482"
+  },
+  {
+    "fecha_envio_utc": "2026-12-27T22:30:40.049854+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] CatAstrophy",
+    "enlace": "https://store.steampowered.com/app/3059040/CatAstrophy/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-3059040-CatAstrophy--4b257e272d"
   }
 ]
