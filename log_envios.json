@@ -4454,5 +4454,21 @@
     "titulo": "[Informativo] Castle Away",
     "enlace": "https://store.steampowered.com/app/4362480/Castle_Away/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-4362480-Castle_Away--1ccebbb79d"
+  },
+  {
+    "fecha_envio_utc": "2026-12-29T01:30:30.717781+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[Recomendado] Dung Ho",
+    "enlace": "https://store.steampowered.com/app/4133210/Dung_Ho/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-4133210-Dung_Ho--c83458b8a7"
+  },
+  {
+    "fecha_envio_utc": "2026-12-29T01:30:34.156443+00:00",
+    "feed": "Reseñas Curator Comuesp",
+    "channel_id": "1440370890368876595",
+    "titulo": "[No recomendado] Eggscape",
+    "enlace": "https://store.steampowered.com/app/4964860/Eggscape/",
+    "uid": "steam-curator-9753302-https-store-steampowered-com-app-4964860-Eggscape--5fe39fd970"
   }
 ]
