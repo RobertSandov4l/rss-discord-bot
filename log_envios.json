@@ -4494,5 +4494,21 @@
     "titulo": "[Informativo] Mech Reign",
     "enlace": "https://store.steampowered.com/app/5136060/Mech_Reign/",
     "uid": "steam-curator-9753302-https-store-steampowered-com-app-5136060-Mech_Reign--96dc2507ca"
+  },
+  {
+    "fecha_envio_utc": "2027-01-01T02:00:30.049794+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Feliz año nuevo.",
+    "enlace": "https://steamcommunity.com/groups/comuespanol/announcements/detail/764086692771532350",
+    "uid": "https://steamcommunity.com/groups/comuespanol/announcements/detail/764086692771532350"
+  },
+  {
+    "fecha_envio_utc": "2027-01-01T02:00:33.219478+00:00",
+    "feed": "Comunidad en español",
+    "channel_id": "1440368053337587722",
+    "titulo": "Feliz año nuevo.",
+    "enlace": "https://steamcommunity.com/groups/comuespanol/events//764086692771532349",
+    "uid": "https://steamcommunity.com/groups/comuespanol/events//764086692771532349"
   }
 ]
